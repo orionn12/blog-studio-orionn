@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="920" viewBox="0 0 760 920" role="img" aria-labelledby="title desc">
+<title id="title">エージェントの終了通知をAndroidへまとめる仕組み</title>
+<desc id="desc">Codex、Claude Code、Antigravity内蔵Geminiの終了イベントから共通スクリプトを呼び、ntfyを通じてAndroidへ通知する。</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#39786f" stroke-width="1.5"/></marker></defs>
+<rect width="760" height="920" rx="24" fill="#f2f7f8"/>
+<g font-family="'Noto Sans JP','Yu Gothic',sans-serif" text-anchor="middle" fill="#173247">
+<text x="380" y="65" font-size="28" font-weight="700">作業の終了をスマホで受け取る</text>
+<rect x="50" y="105" width="660" height="82" rx="16" fill="#d4e9e5"/><text x="380" y="140" font-size="25" font-weight="700">Codex</text><text x="380" y="169" font-size="20">agent-turn-complete</text>
+<rect x="50" y="205" width="660" height="82" rx="16" fill="#f7dfd0"/><text x="380" y="240" font-size="25" font-weight="700">Claude Code</text><text x="380" y="269" font-size="20">Stop</text>
+<rect x="50" y="305" width="660" height="94" rx="16" fill="#dce5f6"/><text x="380" y="342" font-size="25" font-weight="700">Gemini（Antigravity内蔵）</text><text x="380" y="375" font-size="20">Stop ＋ バックグラウンド作業の終了確認</text>
+<path d="M380 413V461" stroke="#39786f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="70" y="480" width="620" height="100" rx="16" fill="#173247"/><text x="380" y="522" font-size="26" font-weight="700" fill="white">共通の通知スクリプト</text><text x="380" y="555" font-size="20" fill="#def3ed">エージェント名と作業フォルダー名を送信</text>
+<path d="M380 594V632" stroke="#39786f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="70" y="651" width="620" height="82" rx="16" fill="#d4e9e5"/><text x="380" y="686" font-size="26" font-weight="700">ntfy</text><text x="380" y="716" font-size="20">3つとも同じトピックへ</text>
+<path d="M380 747V785" stroke="#39786f" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="70" y="804" width="620" height="80" rx="16" fill="#173247"/><text x="380" y="853" font-size="26" font-weight="700" fill="white">Androidで通知を受信</text>
+</g></svg>
