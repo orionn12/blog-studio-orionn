@@ -1,7 +1,7 @@
 ---
 title: "Gmailのラベル分け・自動振り分けをChrome操作でAIエージェントに丸投げした手順"
 published: 2026-12-07
-draft: false
+draft: true
 description: "手動でやるのが手間で放置しがちだったGmailのメール整理を、Chromeを操作できるAIエージェントにおまかせ。PC上のChromeでラベル作成から既存メールの一括除外、今後の自動フィルタ設定まで最初から最後まで任せる手順を紹介します。"
 image: "/images/gmail-label-agent/hero.webp"
 tags: ["Gmail", "Gemini", "Chrome", "AIエージェント", "メール整理"]
