@@ -3,7 +3,7 @@ title: "【通勤・家事のお供に】Audible(オーディブル)を3年使�
 published: 2025-04-13
 updated: 2025-06-22
 draft: false
-description: "「読書はしたいけど時間がない…」 「活字を読むのは苦手だけど知識を得たい…」 そう思っているあなたに試してほしいのが、Amazonの提供するオーディオブックサービス Audible(オーディブル) です。 私も長く愛用し [&helli"
+description: "Audibleを3年間愛用して分かった、生活を豊かにするメリットと気になるデメリットをレビューします。"
 image: "/images/wp-import/audible-review/audible.jpg.webp"
 tags: ["Audible","オーディオブック","サブスク","レビュー"]
 category: "サブスク"
