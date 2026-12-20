@@ -72,6 +72,31 @@ export const profileConfig: ProfileConfig = {
 			icon: "fa6-brands:x-twitter",
 			url: "https://x.com/tgjL72cBvHHoRcw",
 		},
+		{
+			name: "Zenn",
+			icon: "simple-icons:zenn",
+			url: "https://zenn.dev/orionn",
+		},
+		{
+			name: "YouTube",
+			icon: "fa6-brands:youtube",
+			url: "https://www.youtube.com/@orionn3832",
+		},
+		{
+			name: "TikTok",
+			icon: "fa6-brands:tiktok",
+			url: "https://www.tiktok.com/@orionn20",
+		},
+		{
+			name: "Instagram",
+			icon: "fa6-brands:instagram",
+			url: "https://www.instagram.com/orionn1415w/",
+		},
+		{
+			name: "Reddit",
+			icon: "fa6-brands:reddit-alien",
+			url: "https://www.reddit.com/user/studio-orionn/",
+		},
 	],
 };
 

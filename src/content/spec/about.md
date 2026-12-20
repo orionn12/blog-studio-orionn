@@ -9,6 +9,16 @@ IT系の仕事をしながら、AIを使って開発活動をしています。
 
 新しいツールや技術を試すのが日課で、このブログでは日々の中で出会った「使えるもの・面白いもの」を自分の視点で紹介しています。
 
+## SNS・ほかの発信先
+
+- **X** — [@tgjL72cBvHHoRcw](https://x.com/tgjL72cBvHHoRcw)
+- **Zenn** — [zenn.dev/orionn](https://zenn.dev/orionn)（技術記事）
+- **YouTube** — [@orionn3832](https://www.youtube.com/@orionn3832)
+- **TikTok** — [@orionn20](https://www.tiktok.com/@orionn20)
+- **Instagram** — [@orionn1415w](https://www.instagram.com/orionn1415w/)
+- **Reddit** — [u/studio-orionn](https://www.reddit.com/user/studio-orionn/)
+- **GitHub** — [orionn12](https://github.com/orionn12)
+
 ## 書いていること
 
 - **開発** — ゲーム開発（Roblox）、AIを活用した開発・ツール・環境構築など
