@@ -29,19 +29,23 @@ Xで、AIを使ってゲームを作るなら、Unityにこだわる必要はな
 
 **[Godot（ゴドー）](https://godotengine.org/)** は、オープンソースのゲームエンジンです。たとえば、シェフの見た目や動きを[「シーン」というひとまとまりの部品](https://docs.godotengine.org/ja/stable/getting_started/step_by_step/nodes_and_scenes.html)にして、別の店でも使い回せます。今回はGDScriptという言語で動きを書きました。
 
-## Godotの厨房で、サラダを1皿
+## 同じ操作で、サラダを1皿作ってみました
 
-ふたりでレタスとトマトを分担して切って、真ん中のお皿に盛り付けます。右のシェフが一度サラダを作業台に置いてから、お客さんのところまで運ぶ様子を見てみてください。
+**左がUnity、右がGodotです。** Godot版でふたり分の移動とボタン操作を記録して、Unity版でもそのまま再生してみました。
 
-※ 現在制作中のため、ゲーム画面や操作方法は今後変更になる場合があります。
+レタスとトマトを同時に切って、真ん中のお皿に盛り付けます。できたてのサラダを運ぶときの足取りや、窓から差し込む光の色合いに注目してみてください。
 
-![Godot版のプレイ。ふたりのシェフがレタスとトマトでサラダを作り、カウンターへ運ぶ様子](/images/cooking-game-unity-to-godot/play.gif)
+![左がUnity、右がGodot。ふたりのシェフがレタスとトマトを切り、サラダを作ってお客さんに届けるまでを同じ操作で比較](/images/cooking-game-unity-to-godot/kitchen-pair.gif)
 
-<a href="/videos/cooking-game-unity-to-godot/salad.mp4" data-no-swup target="_blank" rel="noopener">プレイ動画を別画面で見る（MP4）</a>
+<a href="/videos/cooking-game-unity-to-godot/kitchen-pair.mp4" data-no-swup target="_blank" rel="noopener">比較動画を大きな画面で見る（MP4）</a>
+
+最後に、右のふたりだけが両手を上げて喜びます。実は、今の試作では喜ぶタイミングが少し違っていて、Godot版は料理を渡したとき、Unity版はお会計が済んだときです。
+
+※ 見比べやすいように、画面上の操作案内などは隠しています。ゲーム画面や操作方法は今後変更になる場合があります。
 
 ### 同じキャラを動かすと、見た目は変わる？
 
-ここからは、左がUnity、右がGodotです。ふたりがくるっと振り向くときの目や、歩いたときの髪と服の揺れを見比べてみてください。
+こちらも左がUnity、右がGodotです。ふたりがくるっと振り向くときの目や、歩いたときの髪と服の揺れを見比べてみてください。
 
 ![左右で同じ動きをするシェフたち。左がUnity、右がGodot。歩いて振り向き、最後に両手を上げて喜ぶ](/images/cooking-game-unity-to-godot/chefs-motion.webp)
 
