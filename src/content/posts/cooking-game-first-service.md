@@ -1,7 +1,7 @@
 ---
 title: "トマトは投げて、レジは運ぶ。料理ゲームがひとまず遊べるようになりました"
 published: 2026-12-30
-draft: false
+draft: true
 description: "制作中の料理ゲームで、注文を聞いてからお会計まで、ひと通りお店を回せるようになりました。トマトをまな板に投げたり、営業中にレジを引っ越したり。ふたりで遊んでいる様子を動く画像で紹介します。"
 image: "/images/cooking-game-first-service/cover.jpg?v=r57"
 shareCover: true
