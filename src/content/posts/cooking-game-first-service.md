@@ -1,9 +1,9 @@
 ---
 title: "トマトは投げて、レジは運ぶ。料理ゲームがひとまず遊べるようになりました"
 published: 2026-12-30
-draft: true
+draft: false
 description: "制作中の料理ゲームで、注文を聞いてからお会計まで、ひと通りお店を回せるようになりました。トマトをまな板に投げたり、営業中にレジを引っ越したり。ふたりで遊んでいる様子を動く画像で紹介します。"
-image: "/images/cooking-game-first-service/cover.jpg?v=r57"
+image: "/images/cooking-game-first-service/cover.jpg?v=r59"
 shareCover: true
 tags: ["ゲーム開発", "個人開発", "Godot", "協力プレイ"]
 category: programming
@@ -19,8 +19,8 @@ lang: "ja"
 まずは、ふたりでサラダを作っているところを見てください。右のシェフが木箱から取り出すトマトに注目です。
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="/images/cooking-game-first-service/throw-and-chop-still.webp?v=r57" />
-  <img src="/images/cooking-game-first-service/throw-and-chop.gif?v=r57" width="960" height="540" alt="右のシェフがトマトを投げ、左のシェフがまな板で切ってレタスの上に盛り付ける" loading="eager" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="/images/cooking-game-first-service/throw-and-chop-still.webp?v=r59" />
+  <img src="/images/cooking-game-first-service/throw-and-chop.gif?v=r59" width="960" height="540" alt="右のシェフがトマトを投げ、左のシェフがまな板で切ってレタスの上に盛り付ける" loading="eager" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" />
 </picture>
 
 まな板に直接投げちゃいます。
@@ -36,8 +36,8 @@ lang: "ja"
 木箱の前で **A** を押すと、レタスをひとつ手に取ります。まな板の前でもう一度押すと、今度は置きます。そのまま押し続けると包丁を使い始めます。
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="/images/cooking-game-first-service/lettuce-still.webp?v=r57" />
-  <img src="/images/cooking-game-first-service/lettuce.webp?v=r57" width="880" height="496" alt="木箱からレタスをつかみ、まな板で切って、真ん中の白いお皿に盛り付ける" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="/images/cooking-game-first-service/lettuce-still.webp?v=r59" />
+  <img src="/images/cooking-game-first-service/lettuce.webp?v=r59" width="880" height="496" alt="木箱からレタスをつかみ、まな板で切って、真ん中の白いお皿に盛り付ける" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" />
 </picture>
 
 ゲージが100％になったら、いったんボタンを離して、もう一度 **A** で回収。お皿の前で **A** を押すと盛り付けられます。切っている途中で手を離しても、続きから再開できます。
@@ -55,8 +55,8 @@ lang: "ja"
 そんなときは、営業中でもレジのほうを持ってきちゃいます。
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="/images/cooking-game-first-service/move-register-still.webp?v=r57" />
-  <img src="/images/cooking-game-first-service/move-register.webp?v=r57" width="880" height="496" alt="カウンターのレジを両手で持ち上げ、注文を待つお客さんの隣まで運んで置き直す" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="/images/cooking-game-first-service/move-register-still.webp?v=r59" />
+  <img src="/images/cooking-game-first-service/move-register.webp?v=r59" width="880" height="496" alt="カウンターのレジを両手で持ち上げ、注文を待つお客さんの隣まで運んで置き直す" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" />
 </picture>
 
 手を空けて **Y** を押すと、目の前の設備を持ち上げます。置きたい場所でもう一度 **Y**。レジはカウンターの中で移動できて、厨房では食材を載せたまま作業台ごと運べます。
@@ -68,8 +68,8 @@ lang: "ja"
 カウンターにお客さんが来ても、最初の吹き出しは「？」です。ベルの前で **Aを長押し** すると、何を頼みたいのかが絵で分かります。
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="/images/cooking-game-first-service/orders-still.webp?v=r57" />
-  <img src="/images/cooking-game-first-service/orders.webp?v=r57" width="816" height="460" alt="ふたりで注文を聞くと疑問符がお水とサラダの絵に変わる。それぞれの注文口へ運んでお渡し" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="/images/cooking-game-first-service/orders-still.webp?v=r59" />
+  <img src="/images/cooking-game-first-service/orders.webp?v=r59" width="816" height="460" alt="ふたりで注文を聞くと疑問符がお水とサラダの絵に変わる。それぞれの注文口へ運んでお渡し" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" />
 </picture>
 
 今回は左がお水、右がサラダ。お水は空のカップを取って、ウォーターサーバーの前で **Aを長押し** してくみます。サラダはレタスとトマトをそれぞれ切って、同じお皿に盛れば完成です。
@@ -83,8 +83,8 @@ lang: "ja"
 このあたりから、サラダとお水しか出していないのに、だんだん忙しくなってきます。
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="/images/cooking-game-first-service/cashier-still.webp?v=r57" />
-  <img src="/images/cooking-game-first-service/cashier.webp?v=r57" width="896" height="504" alt="返却口に食器が戻る。左でカップを洗う間に右で会計が進み、金貨が左上の所持金に飛んでいく" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="/images/cooking-game-first-service/cashier-still.webp?v=r59" />
+  <img src="/images/cooking-game-first-service/cashier.webp?v=r59" width="896" height="504" alt="返却口に食器が戻る。左でカップを洗う間に右で会計が進み、金貨が左上の所持金に飛んでいく" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" />
 </picture>
 
 左は返ってきたカップをシンクで洗っています。右はレジで **Aを長押し** してお会計。100％になると、金貨が画面左上の所持金に飛んでいきます。
@@ -98,8 +98,8 @@ lang: "ja"
 手を空けて話しかけると、今回売ってくれる品物と値段が出ます。買うときは **○**、見送るときは **×** を選んで、**A** で決定します。
 
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="/images/cooking-game-first-service/delivery-still.webp?v=r57" />
-  <img src="/images/cooking-game-first-service/delivery.webp?v=r57" width="820" height="460" alt="業者から24Gでトマトの木箱を購入。裏口に届いた赤いリボンの箱を開けると、トマトの木箱が増える" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="/images/cooking-game-first-service/delivery-still.webp?v=r59" />
+  <img src="/images/cooking-game-first-service/delivery.webp?v=r59" width="820" height="460" alt="業者から24Gでトマトの木箱を購入。裏口に届いた赤いリボンの箱を開けると、トマトの木箱が増える" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px" />
 </picture>
 
 今回は **24Gでトマトの木箱** を買いました。しばらくすると裏口の近くに赤いリボンの箱が届くので、**A** で開けて、**Y** で好きな場所へ運びます。何を買おうか迷っている間も、お店の営業は続いています。
